@@ -1,0 +1,1 @@
+{ "name": "Vora — AI Assistant", "short_name": "Vora", "description": "Your intelligent AI assistant crafted by J-Studios.", "start_url": "./", "display": "standalone", "background_color": "#07090e", "theme_color": "#6366f1", "orientation": "portrait", "icons": [ { "src": "icon.png", "sizes": "252x252", "type": "image/png", "purpose": "any maskable" } ] }
